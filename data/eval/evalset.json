@@ -1,0 +1,12 @@
+[
+  {
+    "id": "e1",
+    "question": "What is the refund policy?",
+    "expectedDocId": "policy_refunds"
+  },
+  {
+    "id": "e2",
+    "question": "Who gets priority support and what is the SLA?",
+    "expectedDocId": "support_priority"
+  }
+]

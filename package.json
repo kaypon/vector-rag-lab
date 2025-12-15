@@ -1,0 +1,23 @@
+{
+  "name": "vector-rag-lab",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "ingest": "tsx src/ingest.ts",
+    "ask": "tsx src/ask.ts",
+    "eval": "tsx src/eval.ts"
+  },
+  "dependencies": {
+    "chromadb": "^1.8.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
